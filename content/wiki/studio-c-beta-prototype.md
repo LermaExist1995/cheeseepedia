@@ -1,16 +1,15 @@
 +++
-title = "Studio C Beta Prototype"
 draft = false
-tags = ["Stage Variations"]
-categories = ["Chuck E. Cheese's"]
+title = "Studio C Alta "
 startDate = "2000-04-10"
 endDate = "2022-10-18"
-contributors = ["CECBowlingGreen","CyberSnout","Ceclife13","ShowBizMidwest","BurgersNuggs445","Pasquallytheplumber","The 64th Gamer","Stripes","AstridMascotFan2005"]
-citations = ["<ref></ref>","Studio C (1997)"]
 pageThumbnailFile = "sRbweVELSlf86DNCjP0J.avif"
+contributors = ["CECBowlingGreen", "CyberSnout", "Ceclife13", "ShowBizMidwest", "BurgersNuggs445", "Pasquallytheplumber", "The 64th Gamer", "Stripes", "AstridMascotFan2005"]
+citations = ["<ref></ref>", "Studio C (1997)"]
+tags = ["Stage Variations"]
+categories = ["Chuck E. Cheese's"]
 +++
-
-The ***Studio C Beta Prototype*** is a stage that was installed in Chuck E. Cheese's locations from 2000-2001. This prototype is now extinct, the final one being removed on October 18, 2022.
+The ***Studio C Alta***  is a stage that was installed in Chuck E. Cheese's locations from 2000-2001. This prototype is now extinct, the final one being removed on October 18, 2022.
 
 ## History
 
@@ -26,16 +25,16 @@ In general this stage consisted of a condensed version of the Studio C concept, 
 
 ## Animatronics Used
 
-- {{< wiki-link "Chuck E. Cheese 32m (Animatronic)" >}}
-- {{< wiki-link "Bird (Animatronic)" >}}
-- {{< wiki-link "Pizza Time Clock (Animatronic)" >}}
+* {{< wiki-link "Chuck E. Cheese 32m (Animatronic)" >}}
+* {{< wiki-link "Bird (Animatronic)" >}}
+* {{< wiki-link "Pizza Time Clock (Animatronic)" >}}
 
-## Installed Studio C Prototypes
+## Installed Studio C Altas
 
-| Location                                                              | Condition / Notes           | Opening           |
-|-----------------------------------------------------------------------|-----------------------------|-------------------|
-| Athens, GA (3654-I Atlanta Hwy)                                       | Removed February 2022       | April 10, 2000    |
-| Brownsville, TX (2800 N Expressway)                                   | Removed October 2019        | July 17, 2000     |
-| Tyler, TX (736 West SW Loop 323)                                      | Removed in the Fall of 2021 | July 24, 2000     |
+| Location                                                        | Condition / Notes           | Opening           |
+| --------------------------------------------------------------- | --------------------------- | ----------------- |
+| Athens, GA (3654-I Atlanta Hwy)                                 | Removed February 2022       | April 10, 2000    |
+| Brownsville, TX (2800 N Expressway)                             | Removed October 2019        | July 17, 2000     |
+| Tyler, TX (736 West SW Loop 323)                                | Removed in the Fall of 2021 | July 24, 2000     |
 | {{< wiki-link "Midland, TX (4703 W Loop 250)" >}}               | Removed October 18, 2022    | October 2, 2000   |
 | {{< wiki-link "Clarksville, TN (2821 B Wilma Rudolph Blvd)" >}} | Removed in 2019             | February 22, 2001 |
